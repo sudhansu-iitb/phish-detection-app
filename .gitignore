@@ -1,0 +1,14 @@
+# env
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# outputs
+output/
+data/
+
+# IDE
+.vscode/
+.idea/

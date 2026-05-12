@@ -1,0 +1,251 @@
+{
+  "type": "object",
+  "properties": {
+    "response": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "risk": {
+            "type": "object",
+            "properties": {
+              "is_phish": {
+                "type": "boolean"
+              },
+              "confidence": {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              },
+              "confidence_score": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "is_phish",
+              "confidence",
+              "confidence_score"
+            ],
+            "propertyOrdering": [
+              "is_phish",
+              "confidence",
+              "confidence_score"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "signals": {
+            "type": "object",
+            "properties": {
+              "header": {
+                "type": "object",
+                "properties": {
+                  "score": {
+                    "type": "string",
+                    "enum": [
+                      "low",
+                      "medium",
+                      "high"
+                    ]
+                  },
+                  "indicators": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "score",
+                  "indicators"
+                ],
+                "propertyOrdering": [
+                  "score",
+                  "indicators"
+                ]
+              },
+              "body": {
+                "type": "object",
+                "properties": {
+                  "score": {
+                    "type": "string",
+                    "enum": [
+                      "low",
+                      "medium",
+                      "high"
+                    ]
+                  },
+                  "indicators": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "score",
+                  "indicators"
+                ],
+                "propertyOrdering": [
+                  "score",
+                  "indicators"
+                ]
+              },
+              "ui": {
+                "type": "object",
+                "properties": {
+                  "score": {
+                    "type": "string",
+                    "enum": [
+                      "low",
+                      "medium",
+                      "high"
+                    ]
+                  },
+                  "indicators": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "score",
+                  "indicators"
+                ],
+                "propertyOrdering": [
+                  "score",
+                  "indicators"
+                ]
+              }
+            },
+            "required": [
+              "header",
+              "body",
+              "ui"
+            ],
+            "propertyOrdering": [
+              "header",
+              "body",
+              "ui"
+            ]
+          },
+          "patterns": {
+            "type": "object",
+            "properties": {
+              "attachment_lure": {
+                "type": "boolean"
+              },
+              "conversation_hijack": {
+                "type": "boolean"
+              },
+              "credential_request": {
+                "type": "boolean"
+              },
+              "impersonation_bank": {
+                "type": "boolean"
+              },
+              "impersonation_brand": {
+                "type": "boolean"
+              },
+              "impersonation_government": {
+                "type": "boolean"
+              },
+              "impersonation_tech": {
+                "type": "boolean"
+              },
+              "link_obfuscation": {
+                "type": "boolean"
+              },
+              "payment_request": {
+                "type": "boolean"
+              },
+              "spoofed_sender": {
+                "type": "boolean"
+              },
+              "suspicious_link": {
+                "type": "boolean"
+              },
+              "threat_language": {
+                "type": "boolean"
+              },
+              "too_good_to_be_true": {
+                "type": "boolean"
+              },
+              "urgency_pressure": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "attachment_lure",
+              "conversation_hijack",
+              "credential_request",
+              "impersonation_bank",
+              "impersonation_brand",
+              "impersonation_government",
+              "impersonation_tech",
+              "link_obfuscation",
+              "payment_request",
+              "spoofed_sender",
+              "suspicious_link",
+              "threat_language",
+              "too_good_to_be_true",
+              "urgency_pressure"
+            ],
+            "propertyOrdering": [
+              "attachment_lure",
+              "conversation_hijack",
+              "credential_request",
+              "impersonation_bank",
+              "impersonation_brand",
+              "impersonation_government",
+              "impersonation_tech",
+              "link_obfuscation",
+              "payment_request",
+              "spoofed_sender",
+              "suspicious_link",
+              "threat_language",
+              "too_good_to_be_true",
+              "urgency_pressure"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "risk",
+          "summary",
+          "keywords",
+          "signals",
+          "patterns"
+        ],
+        "propertyOrdering": [
+          "id",
+          "risk",
+          "summary",
+          "keywords",
+          "signals",
+          "patterns"
+        ]
+      }
+    }
+  },
+  "required": [
+    "response"
+  ],
+  "propertyOrdering": [
+    "response"
+  ]
+}
